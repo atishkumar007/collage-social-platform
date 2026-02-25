@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home | College Social Platform</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f1f5f9;
+      color: #0f172a;
+    }
+
+    /* Navbar */
+    nav {
+      background: #0f172a;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav h1 {
+      font-size: 22px;
+    }
+
+    nav .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+
+    nav .nav-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Dashboard */
+    .dashboard {
+      padding: 30px;
+    }
+
+    .welcome {
+      font-size: 20px;
+      margin-bottom: 25px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: #475569;
+    }
+
+    /* Group section */
+    .groups {
+      margin-top: 40px;
+    }
+
+    .groups h2 {
+      margin-bottom: 15px;
+    }
+
+    .group-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .group {
+      background: #e2e8f0;
+      padding: 12px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .group:hover {
+      background: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Mochi College Hub</h1>
+    <div class="nav-links">
+      <a href="home.html">Home</a>
+      <a href="groups.html">Groups</a>
+      <a href="profile.html">Profile</a>
+      <a href="index.html">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Dashboard Content -->
+  <div class="dashboard">
+    <div class="welcome">👋 Welcome, Student</div>
+
+    <div class="cards">
+      <div class="card" onclick="goToGroups()">
+        <h3>👥 Join Groups</h3>
+        <p>Explore and join interest-based groups</p>
+      </div>
+
+      <div class="card" onclick="createGroup()">
+        <h3>➕ Create Group</h3>
+        <p>Start your own community</p>
+      </div>
+
+      <div class="card" onclick="openProfile()">
+        <h3>👤 My Profile</h3>
+        <p>View and edit your profile</p>
+      </div>
+
+      <div class="card" onclick="openMentor()">
+        <h3>🎯 Placement Help</h3>
+        <p>Connect with seniors & mentors</p>
+      </div>
+    </div>
+
+    <!-- Groups Preview -->
+    <div class="groups">
+      <h2>Your Groups</h2>
+      <div class="group-list">
+        <div class="group">💃 Dance</div>
+        <div class="group">💻 Coding</div>
+        <div class="group">🎤 Singing</div>
+        <div class="group">📚 Study</div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function goToGroups() {
+      window.location.href = 'groups.html';
+    }
+
+    function createGroup() {
+      alert('Create Group page will be added next');
+    }
+
+    function openProfile() {
+      window.location.href = 'profile.html';
+    }
+
+    function openMentor() {
+      alert('Placement & mentorship page coming soon');
+    }
+  </script>
+
+</body>
+</html>
